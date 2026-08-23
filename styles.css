@@ -61,6 +61,16 @@ main {
   background-color: rgb(255, 255, 255, 0.9);
 }
 
+.site-footer {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.site-footer a {
+  color: #910032;
+  font-size: 0.7rem;
+}
+
 .sub-section-title-top, 
 .sub-section-title-bottom {
   display: flex;

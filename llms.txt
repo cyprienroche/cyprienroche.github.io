@@ -1,0 +1,30 @@
+# Cyprien Roche
+
+> Site personnel officiel de Cyprien Roche, fondateur de The Prep et Product Manager en France.
+
+Ce site présente le parcours professionnel, la formation et les domaines d'expertise de Cyprien Roche. Pour les informations les plus récentes, consulter la page d'accueil et le profil LinkedIn officiel.
+
+## Pages principales
+
+- [Site personnel de Cyprien Roche](https://cyprienroche.github.io/): biographie, expérience et formation.
+- [Profil LinkedIn de Cyprien Roche](https://www.linkedin.com/in/cyprienroche/): profil professionnel officiel.
+- [The Prep](https://theprep.fr/): entreprise fondée par Cyprien Roche pour aider les étudiants en classe préparatoire à progresser en anglais et à se préparer aux concours.
+
+## Expérience
+
+- The Prep — Fondateur.
+- Selectra — Product Manager sur AI Chat, Drupal CMS et API Platform.
+- Microsoft — Product Manager Intern.
+
+## Formation
+
+- Imperial College London — Master of Engineering en Computer Science, First-Class Honours, Dean's List.
+
+## Domaines
+
+- Gestion de produit
+- Intelligence artificielle
+- Plateformes API
+- Préparation aux épreuves d'anglais
+
+Dernière mise à jour : 2026-08-23.
