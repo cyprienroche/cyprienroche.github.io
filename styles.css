@@ -167,4 +167,16 @@ main {
   .intro-name {
     justify-content: center;
   }
+
+  .team-comma {
+    display: none;
+  }
+
+  .team {
+    display: block;
+  }
+
+  .sub-section-title-bottom h4:last-child {
+    white-space: nowrap;
+  }
 }
