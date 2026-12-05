@@ -68,6 +68,10 @@ p {
   align-items: baseline;
 }
 
+.intro-name h1 {
+  font-size: inherit;
+}
+
 .intro-link {
   color: #910032;
 }
