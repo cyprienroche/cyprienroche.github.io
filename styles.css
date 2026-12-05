@@ -50,6 +50,20 @@ p {
   margin-bottom: 0.5em;
 }
 
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 2em;
+}
+
+.portrait {
+  flex-shrink: 0;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #910032;
+}
+
 .intro-link {
   color: #910032;
 }
@@ -129,6 +143,12 @@ main {
 
 /* Responsive styles for small size screens */
 @media (max-width: 400px) {
+  .intro {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1em;
+  }
+
   main {
     margin: 25px 2%;
     padding: 25px 1%;
