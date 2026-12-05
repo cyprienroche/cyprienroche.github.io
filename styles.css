@@ -99,6 +99,7 @@ main {
 }
 
 .education-grade {
+  display: block;
   font-size: 0.85em;
 }
 
