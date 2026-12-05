@@ -90,7 +90,10 @@ main {
 
 .site-footer a {
   color: #910032;
-  font-size: 0.7rem;
+}
+
+.sub-section + .sub-section {
+  margin-top: 1.5em;
 }
 
 .sub-section-title-top, 
