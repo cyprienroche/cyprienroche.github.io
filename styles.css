@@ -179,6 +179,14 @@ main {
     text-align: center;
   }
 
+  .portrait-column {
+    display: contents;
+  }
+
+  .linkedin {
+    order: 1;
+  }
+
   .intro-name {
     flex-direction: column;
     align-items: center;
