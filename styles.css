@@ -61,7 +61,6 @@ p {
   width: 120px;
   height: 120px;
   border-radius: 50%;
-  border: 3px solid #910032;
 }
 
 .intro-link {
@@ -143,12 +142,6 @@ main {
 
 /* Responsive styles for small size screens */
 @media (max-width: 400px) {
-  .intro {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1em;
-  }
-
   main {
     margin: 25px 2%;
     padding: 25px 1%;
@@ -160,5 +153,18 @@ main {
 
   h1, h2 {
     font-size: 16px;
+  }
+}
+
+/* Portrait above the intro, centred, on phones */
+@media (max-width: 600px) {
+  .intro {
+    flex-direction: column;
+    gap: 1.25em;
+    text-align: center;
+  }
+
+  .intro-name {
+    justify-content: center;
   }
 }
